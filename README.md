@@ -5,7 +5,7 @@ We build and test workflows for long-running AI agents. Our open-source work cov
 [Engineering site](https://resonance-null.github.io/) · [Українською](https://resonance-null.github.io/uk/) · [Email](mailto:resonancenull@proton.me)
 
 - [Evidence-gated Workflows](https://github.com/resonance-null/evidence-gated-workflows) has seven runnable Python examples, tests and a [live replay](https://resonance-null.github.io/evidence-gated-workflows/#failure-traces).
-- [CuriousBenchmarks audit](https://resonance-null.github.io/audits/curiousbenchmarks/) traces 11 findings to fixes merged upstream.
+- Our [engineering audits](https://github.com/resonance-null-backend/audits) document reproducible findings and link to upstream pull requests.
 - [AI Ontology](https://github.com/resonance-null/ai-ontology) is a bilingual research book with code for auditing agent memory, evidence and revision.
 - [Editions](https://github.com/resonance-null/editions) collects the open books in English and Ukrainian.
 
