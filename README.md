@@ -17,6 +17,8 @@
 
 ## What can a passing test miss?
 
+**[A SWAP gate that never swapped.](https://resonance-null.github.io/research/swap/)** Unitarity and two successive swaps both check out. Try one swap on `|01⟩`, then follow the Lean proof. [Four quantum software notes](https://resonance-null.github.io/research/) · [Run the audit](https://github.com/resonance-null-backend/quantum-audit/blob/main/reproduce/README.md)
+
 **A vanishing gradient.** In NVIDIA Warp, multiplying both inputs to `atan2` by 256 left the angle unchanged. The gradient with respect to the original point went from `[-0.5, 0.5]` to `[0, 0]`. [Reproduce it on CPU or CUDA →](https://github.com/NVIDIA/warp/pull/2245)
 
 **[Two formulas that disagree at exactly one point.](https://github.com/resonance-null/universe-level-tests/blob/main/Example.lean)** For two-variable universe level expressions with at most two nested successors, we proved in Lean 4 that eight well-chosen inputs suffice to test equality everywhere. Every set of seven misses a pair. [Read the proof →](https://github.com/resonance-null/universe-level-tests/blob/main/Minimum.lean)
